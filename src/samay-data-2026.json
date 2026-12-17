@@ -1,0 +1,137 @@
+{
+ "basis": "Cases by created date. 2026 = 1 Jan to 14 Dec 2026 (filters in UTC); Dec partial. Values marked derived were computed by subtraction in that chat, not returned directly. Samay's 'settled' filter counts arbitration cases at notice stage 5 (award), so arbitration figures are awards, not settlements. 2025 settled is left out because it isn't split by type. Arbitration / mediation monthly counts and 2026 totals updated 14 Dec (later pull): arbitration 65,724 (was 65,720), mediation 369,606 (was 369,604); only December differs.",
+ "totals": {
+  "2025": {
+   "all": 318948,
+   "arbitration": 77614,
+   "mediation_derived": 241334
+  },
+  "2026": {
+   "all": 435324,
+   "arbitration": 65724,
+   "mediation_derived": 369606,
+   "settled_mediation_derived": 1316,
+   "settled_filter_all_types": 15637,
+   "awards_arbitration_stage5": 14321
+  }
+ },
+ "monthly_2026": [
+  {
+   "month": "Jan",
+   "filed": 11785,
+   "arbitration": 5827,
+   "mediation_derived": 5958,
+   "settled_filter_incl_awards_of_that_months_filings": 2902
+  },
+  {
+   "month": "Feb",
+   "filed": 85985,
+   "arbitration": 12369,
+   "mediation_derived": 73616,
+   "settled_filter_incl_awards_of_that_months_filings": 5016
+  },
+  {
+   "month": "Mar",
+   "filed": 13315,
+   "arbitration": 5643,
+   "mediation_derived": 7672,
+   "settled_filter_incl_awards_of_that_months_filings": 2222
+  },
+  {
+   "month": "Apr",
+   "filed": 16588,
+   "arbitration": 15491,
+   "mediation_derived": 1097,
+   "settled_filter_incl_awards_of_that_months_filings": 2021
+  },
+  {
+   "month": "May",
+   "filed": 5180,
+   "arbitration": 5084,
+   "mediation_derived": 96,
+   "settled_filter_incl_awards_of_that_months_filings": 1877
+  },
+  {
+   "month": "Jun",
+   "filed": 56372,
+   "arbitration": 1664,
+   "mediation_derived": 54708,
+   "settled_filter_incl_awards_of_that_months_filings": 206
+  },
+  {
+   "month": "Jul",
+   "filed": 6454,
+   "arbitration": 1816,
+   "mediation_derived": 4638,
+   "settled_filter_incl_awards_of_that_months_filings": 712
+  },
+  {
+   "month": "Aug",
+   "filed": 41719,
+   "arbitration": 8137,
+   "mediation_derived": 33582,
+   "settled_filter_incl_awards_of_that_months_filings": 444
+  },
+  {
+   "month": "Sep",
+   "filed": 48827,
+   "arbitration": 5915,
+   "mediation_derived": 42912,
+   "settled_filter_incl_awards_of_that_months_filings": 133
+  },
+  {
+   "month": "Oct",
+   "filed": 9243,
+   "arbitration": 199,
+   "mediation_derived": 9044,
+   "settled_filter_incl_awards_of_that_months_filings": 79
+  },
+  {
+   "month": "Nov",
+   "filed": 121058,
+   "arbitration": 3507,
+   "mediation_derived": 117551,
+   "settled_filter_incl_awards_of_that_months_filings": 25
+  },
+  {
+   "month": "Dec",
+   "filed": 18798,
+   "arbitration": 72,
+   "mediation_derived": 18732,
+   "settled_filter_incl_awards_of_that_months_filings": 0
+  }
+ ],
+ "status_2026": {
+  "all_types": {
+   "Neutrals Needs to be Assigned": 315220,
+   "Consented": 2629,
+   "Close No Settlement": 3314,
+   "Closed No Consent": 818,
+   "Hold": 236
+  },
+  "arbitration": {
+   "Neutrals Needs to be Assigned": 62523,
+   "Consented": 1444,
+   "Close No Settlement": 695,
+   "Closed No Consent": 160,
+   "Hold": 17,
+   "Other or blank (derived)": 881
+  },
+  "mediation_derived": {
+   "Neutrals Needs to be Assigned": 252697,
+   "Consented": 1185,
+   "Close No Settlement": 2619,
+   "Closed No Consent": 658,
+   "Hold": 219,
+   "Other or blank": 112226
+  }
+ },
+ "product_families_2026": {
+  "Credit cards (Credit Card, Credit card, Credit Card Account, CC Lok Adalat)": 169785,
+  "Vehicle loans": 86226,
+  "Personal loans (Personal Loan, Insta Personal Loan)": 19548,
+  "Property and home loans (LAP variants, Home/Housing Loan, HE_HL)": 12024,
+  "Unmapped codes, other or blank (derived)": 147741
+ },
+ "source": "Samay, 14 Dec 2026"
+}

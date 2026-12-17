@@ -1,0 +1,122 @@
+{
+ "funnel": [
+  {
+   "stage": "Surveys sent",
+   "count": 29514,
+   "pct": 100.0
+  },
+  {
+   "stage": "Delivered",
+   "count": 14449,
+   "pct": 49.0
+  },
+  {
+   "stage": "Read",
+   "count": 10075,
+   "pct": 34.1
+  },
+  {
+   "stage": "Responses",
+   "count": 784,
+   "pct": 2.7
+  }
+ ],
+ "questions": [
+  {
+   "key": "screen_treated_respect",
+   "short": "Treated with respect",
+   "question": "Were you treated with respect?",
+   "avg": 3.68,
+   "standard": null,
+   "low": null
+  },
+  {
+   "key": "screen_full_chance",
+   "short": "Full chance to share",
+   "question": "Did you get a full chance to share your side?",
+   "avg": 3.21,
+   "standard": "genuine_opportunity",
+   "low": null
+  },
+  {
+   "key": "screen_understand_process",
+   "short": "Understood process",
+   "question": "Did you understand every step of the process?",
+   "avg": 3.14,
+   "standard": null,
+   "low": null
+  },
+  {
+   "key": "screen_fair_process",
+   "short": "Fair process",
+   "question": "Was the process fair for you?",
+   "avg": 2.99,
+   "standard": null,
+   "low": 44
+  }
+ ],
+ "scale": [
+  {
+   "score": 1,
+   "label": "no, not at all"
+  },
+  {
+   "score": 2,
+   "label": "mostly no"
+  },
+  {
+   "score": 3,
+   "label": "partly"
+  },
+  {
+   "score": 4,
+   "label": "mostly yes"
+  },
+  {
+   "score": 5,
+   "label": "yes, fully"
+  }
+ ],
+ "time": {
+  "median_time_to_respond": "18m",
+  "average_time_to_respond": "16h 8m",
+  "fastest": "< 1m",
+  "responses_timed": "784"
+ },
+ "byProcess": [
+  {
+   "process": "Conciliation",
+   "rate": 4.2
+  },
+  {
+   "process": "Arbitration",
+   "rate": 1.5
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2026-11",
+   "sent": 1854,
+   "delivered": 293,
+   "responses": 18
+  }
+ ],
+ "assignment": [
+  {
+   "process": "Arbitration",
+   "cases": 74249,
+   "neutral": 61953,
+   "neutralPct": 83,
+   "part": 6460,
+   "partPct": 9
+  },
+  {
+   "process": "Mediation",
+   "cases": 375463,
+   "neutral": 8276,
+   "neutralPct": 2,
+   "part": 12110,
+   "partPct": 3
+  }
+ ]
+}
